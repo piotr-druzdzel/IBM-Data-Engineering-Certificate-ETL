@@ -1,69 +1,50 @@
-"""
-Load functions of the ETL process for CSV and SQL 
-with added logging functionality via the decorator.
-"""
+"""Load: write the table to a CSV file, a SQLite database and a chart."""
 
-import logging
+import sqlite3
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 import pandas as pd
+
 from progress_logging import log
 
+
 @log
-def load_to_csv(df: pd.DataFrame, csv_path: str) -> None:
-    """
-    Saves a pandas DataFrame to a CSV file at the specified path.
-
-    Args:
-        df (pandas.DataFrame): The DataFrame to save as a CSV file.
-        csv_path (str): The path to the output CSV file.
-
-    Raises:
-        ValueError: If `csv_path` is not a valid string representing a file path.
-        IOError: If there are errors opening or writing to the CSV file.
-        TypeError: If `df` is not a pandas DataFrame.
-        IndexError: If the DataFrame has a multi-index and `index=True` is not specified in `to_csv`.
-        UnicodeEncodeError: If there are issues encoding strings in the DataFrame.
-
-    Returns:
-        None
-    """
-
-    with open(csv_path, 'w') as file:
-        try:
-            df.to_csv(file, index=False)
-            print(f"Saved dataframe to the CSV file: {csv_path}.")
-
-        except (IOError, ValueError, IndexError, UnicodeEncodeError) as e:
-            # Handle specific exceptions with tailored messages
-            print(f"Specific error encountered: \n{e}")
-        
-        except Exception as e:
-            # Handle any other unexpected errors
-            logging.error("General error writing to CSV:", exc_info=True)
+def load_to_csv(banks: pd.DataFrame, path: str) -> None:
+    banks.to_csv(path, index=False)
 
 
 @log
-def load_to_db(df: pd.DataFrame, sql_connection: object, table_name: str, db_file: str) -> None:
-    """
-    Saves a DataFrame to a SQL database as a table.
+def load_to_db(banks: pd.DataFrame, connection: sqlite3.Connection, table: str) -> None:
+    """Replace the table, so running the pipeline twice does not duplicate rows."""
+    banks.to_sql(table, connection, if_exists="replace", index=False)
 
-    Args:
-        df (pd.DataFrame): The DataFrame to save.
-        sql_connection: An open SQL connection object.
-        table_name (str): The name of the table to create or replace.
 
-    Raises:
-        ValueError: If the DataFrame is empty.
-        Exception: For any other errors encountered during saving.
-    """
-
-    if df.empty:
-        raise ValueError("DataFrame is empty. Cannot load to database.")
-
-    try:
-        with sql_connection:
-            df.to_sql(table_name, sql_connection, if_exists='replace', index=False)
-            print(f"Saved dataframe to the database: {db_file}.")
-
-    except Exception as e:
-        raise Exception(f"Error saving DataFrame to database: {e}")
-    
+@log
+def draw_chart(banks: pd.DataFrame, path: str) -> None:
+    ordered = banks.sort_values("MC_USD_Billion")
+    top = ordered["MC_USD_Billion"].max()
+    fig, ax = plt.subplots(figsize=(9, 4.6))
+    ax.barh(
+        ordered["Name"],
+        ordered["MC_USD_Billion"],
+        height=0.65,
+        color=["#f47230" if v == top else "#257de0" for v in ordered["MC_USD_Billion"]],
+    )
+    for i, value in enumerate(ordered["MC_USD_Billion"]):
+        ax.text(value + 4, i, f"{value:,.0f}", va="center", color="#191919")
+    ax.set_title(
+        "The largest banks in the world by market capitalisation, 2023",
+        loc="left",
+        fontweight="bold",
+        fontsize=12,
+        x=-0.42,
+    )
+    ax.set_xlabel("billion US dollars", color="#666666")
+    ax.spines[["top", "right", "left"]].set_visible(False)
+    ax.tick_params(left=False, colors="#666666")
+    ax.set_xlim(0, top * 1.08)
+    fig.savefig(path, dpi=150, bbox_inches="tight")
+    plt.close(fig)

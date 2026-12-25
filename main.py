@@ -1,69 +1,35 @@
-"""
-Main script to perform the complete ETL (Extract, Transform, Load) process 
-for a webscraped data as a project for the IBM Data Engineergin Certificate.
+"""Run the pipeline: web page -> pandas -> CSV, SQLite and a chart."""
 
-1. Extracts data:
-    - Fetches HTML data from a webpage using the `extract` function.
-
-2. Transforms data:
-    - Cleans and manipulates the extracted data using the `transform` function.
-
-3. Loads data:
-    - Saves the transformed data to a CSV file using the `load_to_csv` function.
-    - Saves the data to a SQLite database using the `load_to_db` function.
-
-4. Queries data:
-    - Executes predefined queries on the database table using the `run_query` function.
-
-5. Logs progress:
-    - Utilises a decorator to extend the functionalities of chosen functions.
-"""
-
-import sqlite3
 import logging
+import sqlite3
+from contextlib import closing
+from pathlib import Path
 
-from config import url, table_attribs, csv_file, db_file, log_file, table_name
+import config
+from extract import download, parse_banks
+from load import draw_chart, load_to_csv, load_to_db
+from queries import run_queries
+from transform import add_currencies, read_rates
 
-from extract import extract
-from transform import transform
-from load import load_to_csv, load_to_db
 
-from queries import run_query
+def main() -> None:
+    logging.basicConfig(
+        format="%(asctime)s %(levelname)s %(message)s",
+        level=logging.INFO,
+        datefmt="%Y-%m-%d %H:%M:%S",
+        handlers=[logging.FileHandler(config.LOG_FILE), logging.StreamHandler()],
+    )
+    banks = parse_banks(download(config.URL, Path(config.PAGE_CACHE), config.USER_AGENT), config.SECTION_ID)
+    banks = add_currencies(banks, read_rates(config.RATES_FILE), config.CURRENCIES)
+
+    load_to_csv(banks, config.CSV_FILE)
+    Path(config.CHART_FILE).parent.mkdir(exist_ok=True)
+    draw_chart(banks, config.CHART_FILE)
+    with closing(sqlite3.connect(config.DB_FILE)) as connection:
+        load_to_db(banks, connection, config.TABLE_NAME)
+        for title, result in run_queries(connection, config.TABLE_NAME).items():
+            print(f"\n{title}\n{result.to_string(index=False)}")
 
 
 if __name__ == "__main__":
-
-    # Establish SQL connection
-    connection = sqlite3.connect(db_file)
-
-    # Save logs to log_file and define loggging level
-    logging.basicConfig(format='%(asctime)s %(levelname)s %(message)s',
-                        level=logging.INFO,
-                        datefmt='%Y-%m-%d %H:%M:%S',
-                        handlers=[logging.FileHandler(log_file, 'a'),   # log to file
-                                  logging.StreamHandler()])             # log to console
-
-    # Mark a new run in .log file
-    logging.info("Beginning the ETL process...")
-
-    # Extract data from the website
-    df = extract(url, table_attribs)
-
-    # Transform data according to requirements
-    df = transform(df)
-
-    # Load the data
-    load_to_csv(df, csv_file)
-    load_to_db(df, connection, table_name, db_file)
-
-    # Run the following queries on the database table:
-    query_a = f"SELECT Name, MC_GBP_Billion FROM {table_name}"
-    query_b = f"SELECT Name, MC_EUR_Billion FROM {table_name}"
-    query_c = f"SELECT Name, MC_INR_Billion FROM {table_name}"
-    
-    run_query(query_a, connection)
-    run_query(query_b, connection)
-    run_query(query_c, connection)
-
-    # Mark the end of the process
-    logging.info("Completed the ETL process.\n")
+    main()

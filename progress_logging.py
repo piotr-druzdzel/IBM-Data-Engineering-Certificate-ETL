@@ -1,50 +1,24 @@
-"""
-Logging function with a decorator to log the ETL progress of chosen functions.
-"""
+"""A decorator that logs when a step starts, ends and how long it takes, or why it failed."""
 
 import logging
+import time
+from collections.abc import Callable
 from functools import wraps
 
-def log_progress(message: str) -> None:
-    """Logs a message with a timestamp to both the console and a log file.
+logger = logging.getLogger("etl")
 
-    Args:
-        message (str): The message to be logged.
 
-    Returns:
-        None
-    """
-
-    print(message)
-    logging.info(message)
-
-def log(func: callable) -> callable:
-    """Decorator that logs the start and end of a function call,
-    along with exception handling and re-raising.
-
-    Args:
-        func (callable): The function to be decorated.
-
-    Returns:
-        function: The decorated wrapper function.
-
-    Raises:
-        Exception: Any exception raised within the decorated function.
-    """
-    
+def log[**P, R](func: Callable[P, R]) -> Callable[P, R]:
     @wraps(func)
-    def wrapper(*args, **kwargs):
+    def wrapper(*args: P.args, **kwargs: P.kwargs) -> R:
+        logger.info("%s started", func.__name__)
+        start = time.perf_counter()
         try:
-            # Log start with message and function name
-            log_progress(f"Calling {func.__name__} ...")
             result = func(*args, **kwargs)
-            # Log end with message and function name
-            log_progress(f"Finished {func.__name__}.")
-            
-            return result
-        
-        except Exception as e:
-            logging.exception(f"Exception raised in {func.__name__}. exception: {str(e)}.")
-            raise e
+        except Exception:
+            logger.exception("%s failed", func.__name__)
+            raise
+        logger.info("%s finished in %.2f s", func.__name__, time.perf_counter() - start)
+        return result
 
     return wrapper

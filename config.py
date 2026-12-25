@@ -1,14 +1,15 @@
-"""
-Configuration variables for the project from IBM Certificate
-"""
+"""Settings of the pipeline."""
 
-# Archive URL to extract the data using webscraping
-url = 'https://web.archive.org/web/20230908091635 /https://en.wikipedia.org/wiki/List_of_largest_banks'
+# A link to one revision of the article never changes, so every run extracts the same table.
+URL = "https://en.wikipedia.org/w/index.php?title=List_of_largest_banks&oldid=1174277585"
+USER_AGENT = "largest-banks-etl/1.0 (python-requests)"
+SECTION_ID = "By_market_capitalization"
+PAGE_CACHE = "data/largest-banks.html"
 
-table_attribs = ['Name', 'MC_USD_Billion']   # Required attributes
-
-csv_file = 'Largest_banks_data.csv'             # Required file name
-db_file = 'Banks.db'                            # Required database name
-log_file = 'ETL.log'                            # Log history
-
-table_name = 'Largest_banks'                    # Required SQL table name 
+RATES_FILE = "exchange_rate.csv"
+CSV_FILE = "Largest_banks_data.csv"
+DB_FILE = "Banks.db"
+LOG_FILE = "ETL.log"
+CHART_FILE = "images/largest-banks.png"
+TABLE_NAME = "Largest_banks"
+CURRENCIES = ("GBP", "EUR", "INR")

@@ -1,5 +1,8 @@
-IBM-Template/*
-IBM-Template/.**
-**/.DS_Store
-__pycache__
-prototyping.ipynb
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+# written by the pipeline
+Banks.db
+ETL.log
+data/

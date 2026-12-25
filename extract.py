@@ -1,61 +1,48 @@
-"""
-Extracting module for the ETL process with added logging functionality via the decorator.
-"""
+"""Extract: read the table of the largest banks from a web page."""
 
-import requests
+from pathlib import Path
+
 import pandas as pd
-from progress_logging import log
+import requests
 from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
+from urllib3.util import Retry
+
+from progress_logging import log
+
 
 @log
-def extract(url: str, table_attributes: list[str]) -> pd.DataFrame:
+def download(url: str, cache: Path, user_agent: str) -> str:
+    """Return the page, from the local copy when there is one.
 
+    The request says who is asking, and a busy answer (429, 5xx) is retried with growing pauses.
     """
-    Extracts tabular information from a given URL under the heading 
-    "By Market Capitalization" and saves it to a pandas DataFrame.
+    if not cache.exists():
+        session = requests.Session()
+        retry = Retry(total=5, backoff_factor=4, status_forcelist=(429, 500, 502, 503, 504))
+        session.mount("https://", HTTPAdapter(max_retries=retry))
+        response = session.get(url, headers={"User-Agent": user_agent}, timeout=60)
+        response.raise_for_status()
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_bytes(response.content)
+    return cache.read_text(encoding="utf-8")
 
-    Args:
-        url (str): The URL of the webpage containing the table.
-        table_attributes (list): A list of column names for the DataFrame.
 
-    Returns:
-        pandas.DataFrame: A DataFrame containing the extracted data.
-
-    Raises:
-        ValueError: If the table is not found.
-    """
-
-    # Get URL content
-    response = requests.get(url)
-
-    # Parse HTML content to Beautiful Soup object
-    soup = BeautifulSoup(response.text, "html.parser")
-
-    # Find the right table in the Soup object 
-    tables = soup.find_all("table", class_="wikitable")
-
-    # Choose the first table, called: "By market capitalization"
-    table = tables[0]
-
-    # Identify rows (containing many columns) in the table
-    rows = table.findAll('tr')
-
-    # Extract data from the table row by row
-    # Initialize an empty list to store Wikitable data
-    data = []
-    for row in rows[1:]:
-
-        # Create a list fo columns in each row
-        columns = row.find_all('td')
-
-        # Extract text from specific cell and strip
-        bank_name = columns[1].text.strip()
-        market_cap = float(columns[2].text.strip())
-
-        # Append rows as lists to list
-        data.append([bank_name, market_cap])
-
-        # Create the dataframe from the appended data list
-        df = pd.DataFrame(data, columns=table_attributes)
-
-    return df
+@log
+def parse_banks(html: str, section_id: str) -> pd.DataFrame:
+    """Return the first table under the given section as the columns Name and MC_USD_Billion."""
+    soup = BeautifulSoup(html, "html.parser")
+    heading = soup.find(id=section_id)
+    if heading is None:
+        raise ValueError(f"no section '{section_id}' on the page")
+    table = heading.find_next("table", class_="wikitable")
+    if table is None:
+        raise ValueError(f"no table under '{section_id}'")
+    rows = []
+    for row in table.find_all("tr"):
+        cells = [cell.get_text(strip=True) for cell in row.find_all("td")]
+        if len(cells) >= 3:  # the header row has no <td> cells
+            rows.append((cells[1], float(cells[2].replace(",", ""))))
+    if not rows:
+        raise ValueError(f"the table under '{section_id}' is empty")
+    return pd.DataFrame(rows, columns=["Name", "MC_USD_Billion"])
