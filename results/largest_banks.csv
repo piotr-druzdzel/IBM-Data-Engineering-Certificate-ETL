@@ -1,0 +1,261 @@
+year,balance_sheet_date,rank,bank,region,assets_usd_bn,currency,units_per_usd,assets_own_bn,source,wikipedia_revision
+2012,2012-12-31,1,ICBC,China,2811.0,CNY,6.230635,17514.32,Relbanks,564230855
+2012,2012-12-31,2,HSBC,Europe,2693.0,USD,1.0,2693.0,Relbanks,564230855
+2012,2012-12-31,3,Deutsche Bank,Europe,2665.0,EUR,0.75792,2019.86,Relbanks,564230855
+2012,2012-12-31,4,Crédit Agricole,Europe,2661.0,EUR,0.75792,2016.83,Relbanks,564230855
+2012,2012-12-31,5,MUFG,Japan,2595.0,JPY,86.107322,223448.5,Relbanks,564230855
+2012,2012-12-31,6,BNP Paribas,Europe,2527.0,EUR,0.75792,1915.26,Relbanks,564230855
+2012,2012-12-31,7,Barclays,Europe,2402.0,GBP,0.618539,1485.73,Relbanks,564230855
+2012,2012-12-31,8,JPMorgan Chase,United States,2359.0,USD,1.0,2359.0,Relbanks,564230855
+2012,2012-12-31,9,Japan Post Bank,Japan,2291.0,JPY,86.107322,197271.87,Relbanks,564230855
+2012,2012-12-31,10,China Construction Bank,China,2239.0,CNY,6.230635,13950.39,Relbanks,564230855
+2012,2012-12-31,11,Bank of America,United States,2210.0,USD,1.0,2210.0,Relbanks,564230855
+2012,2012-12-31,12,Agricultural Bank of China,China,2123.0,CNY,6.230635,13227.64,Relbanks,564230855
+2012,2012-12-31,13,Royal Bank of Scotland,Europe,2115.0,GBP,0.618539,1308.21,Relbanks,564230855
+2012,2012-12-31,14,Bank of China,China,2032.0,CNY,6.230635,12660.65,Relbanks,564230855
+2012,2012-12-31,15,Mizuho,Japan,1982.0,JPY,86.107322,170664.71,Relbanks,564230855
+2012,2012-12-31,16,Citigroup,United States,1865.0,USD,1.0,1865.0,Relbanks,564230855
+2012,2012-12-31,17,Santander,Europe,1682.0,EUR,0.75792,1274.82,Relbanks,564230855
+2012,2012-12-31,18,Société Générale,Europe,1657.0,EUR,0.75792,1255.87,Relbanks,564230855
+2012,2012-12-31,19,Sumitomo Mitsui,Japan,1652.0,JPY,86.107322,142249.3,Relbanks,564230855
+2012,2012-12-31,20,ING,Europe,1540.0,EUR,0.75792,1167.2,Relbanks,564230855
+2013,2013-09-30,1,ICBC,China,3067.57,CNY,6.119585,18772.26,Relbanks,606903247
+2013,2013-09-30,2,HSBC,Europe,2723.36,USD,1.0,2723.36,Relbanks,606903247
+2013,2013-09-30,3,Crédit Agricole,Europe,2623.74,EUR,0.740466,1942.79,Relbanks,606903247
+2013,2013-09-30,4,BNP Paribas,Europe,2504.25,EUR,0.740466,1854.31,Relbanks,606903247
+2013,2013-09-30,5,MUFG,Japan,2476.03,JPY,97.578675,241607.73,Relbanks,606903247
+2013,2013-09-30,6,JPMorgan Chase,United States,2463.31,USD,1.0,2463.31,Relbanks,606903247
+2013,2013-09-30,7,China Construction Bank,China,2454.34,CNY,6.119585,15019.54,Relbanks,606903247
+2013,2013-09-30,8,Deutsche Bank,Europe,2412.95,EUR,0.740466,1786.71,Relbanks,606903247
+2013,2013-09-30,9,Agricultural Bank of China,China,2389.47,CNY,6.119585,14622.57,Relbanks,606903247
+2013,2013-09-30,10,Barclays,Europe,2271.47,GBP,0.619067,1406.19,Relbanks,606903247
+2013,2013-09-30,11,Bank of China,China,2229.95,CNY,6.119585,13646.37,Relbanks,606903247
+2013,2013-09-30,12,Bank of America,United States,2126.65,USD,1.0,2126.65,Relbanks,606903247
+2013,2013-09-30,13,Japan Post Bank,Japan,2072.12,JPY,97.578675,202194.72,Relbanks,606903247
+2013,2013-09-30,14,Citigroup,United States,1899.51,USD,1.0,1899.51,Relbanks,606903247
+2013,2013-09-30,15,Mizuho,Japan,1861.95,JPY,97.578675,181686.61,Relbanks,606903247
+2013,2013-09-30,16,Royal Bank of Scotland,Europe,1826.18,GBP,0.619067,1130.53,Relbanks,606903247
+2013,2013-09-30,17,Société Générale,Europe,1692.87,EUR,0.740466,1253.51,Relbanks,606903247
+2013,2013-09-30,18,Santander,Europe,1608.9,EUR,0.740466,1191.34,Relbanks,606903247
+2013,2013-09-30,19,BPCE,Europe,1546.27,EUR,0.740466,1144.96,Relbanks,606903247
+2013,2013-09-30,20,Sumitomo Mitsui,Japan,1526.6,JPY,97.578675,148963.6,Relbanks,606903247
+2014,2014-12-31,1,ICBC,China,3328.48,CNY,6.206902,20659.55,Relbanks,657306216
+2014,2014-12-31,2,China Construction Bank,China,2704.16,CNY,6.206902,16784.46,Relbanks,657306216
+2014,2014-12-31,3,HSBC,Europe,2634.14,USD,1.0,2634.14,Relbanks,657306216
+2014,2014-12-31,4,Agricultural Bank of China,China,2579.81,CNY,6.206902,16012.63,Relbanks,657306216
+2014,2014-12-31,5,JPMorgan Chase,United States,2573.13,USD,1.0,2573.13,Relbanks,657306216
+2014,2014-12-31,6,BNP Paribas,Europe,2526.98,EUR,0.823655,2081.36,Relbanks,657306216
+2014,2014-12-31,7,Bank of China,China,2463.08,CNY,6.206902,15288.1,Relbanks,657306216
+2014,2014-12-31,8,MUFG,Japan,2337.04,JPY,119.619471,279555.49,Relbanks,657306216
+2014,2014-12-31,9,Crédit Agricole,Europe,2143.88,EUR,0.823655,1765.82,Relbanks,657306216
+2014,2014-12-31,10,Barclays,Europe,2114.13,GBP,0.641545,1356.31,Relbanks,657306216
+2014,2014-12-31,11,Bank of America,United States,2104.53,USD,1.0,2104.53,Relbanks,657306216
+2014,2014-12-31,12,Deutsche Bank,Europe,2078.13,EUR,0.823655,1711.66,Relbanks,657306216
+2014,2014-12-31,13,Citigroup,United States,1842.53,USD,1.0,1842.53,Relbanks,657306216
+2014,2014-12-31,14,Japan Post Bank,Japan,1736.34,JPY,119.619471,207700.07,Relbanks,657306216
+2014,2014-12-31,15,Wells Fargo,United States,1687.16,USD,1.0,1687.16,Relbanks,657306216
+2014,2014-12-31,16,Mizuho,Japan,1640.41,JPY,119.619471,196224.98,Relbanks,657306216
+2014,2014-12-31,17,Royal Bank of Scotland,Europe,1635.93,GBP,0.641545,1049.52,Relbanks,657306216
+2014,2014-12-31,18,China Development Bank,China,1614.99,CNY,6.206902,10024.09,Relbanks,657306216
+2014,2014-12-31,19,Société Générale,Europe,1591.0,EUR,0.823655,1310.44,Relbanks,657306216
+2014,2014-12-31,20,Santander,Europe,1540.08,EUR,0.823655,1268.5,Relbanks,657306216
+2015,2015-06-30,1,ICBC,China,3616.39,CNY,6.199482,22419.74,Relbanks,703875593
+2015,2015-06-30,2,China Construction Bank,China,2939.15,CNY,6.199482,18221.21,Relbanks,703875593
+2015,2015-06-30,3,Agricultural Bank of China,China,2816.6,CNY,6.199482,17461.46,Relbanks,703875593
+2015,2015-06-30,4,Bank of China,China,2629.31,CNY,6.199482,16300.36,Relbanks,703875593
+2015,2015-06-30,5,HSBC,Europe,2571.71,USD,1.0,2571.71,Relbanks,703875593
+2015,2015-06-30,6,JPMorgan Chase,United States,2449.6,USD,1.0,2449.6,Relbanks,703875593
+2015,2015-06-30,7,BNP Paribas,Europe,2400.04,EUR,0.893735,2145.0,Relbanks,703875593
+2015,2015-06-30,8,MUFG,Japan,2323.24,JPY,122.450621,284482.18,Relbanks,703875593
+2015,2015-06-30,9,Bank of America,United States,2149.03,USD,1.0,2149.03,Relbanks,703875593
+2015,2015-06-30,10,Crédit Agricole,Europe,1911.27,EUR,0.893735,1708.17,Relbanks,703875593
+2015,2015-06-30,11,Deutsche Bank,Europe,1901.37,EUR,0.893735,1699.32,Relbanks,703875593
+2015,2015-06-30,12,Barclays,Europe,1882.67,GBP,0.635803,1197.01,Relbanks,703875593
+2015,2015-06-30,13,Citigroup,United States,1829.37,USD,1.0,1829.37,Relbanks,703875593
+2015,2015-06-30,14,Wells Fargo,United States,1720.62,USD,1.0,1720.62,Relbanks,703875593
+2015,2015-06-30,15,Japan Post Bank,Japan,1701.6,JPY,122.450621,208361.98,Relbanks,703875593
+2015,2015-06-30,16,China Development Bank,China,1613.2,CNY,6.199482,10001.0,Relbanks,703875593
+2015,2015-06-30,17,Mizuho,Japan,1563.88,JPY,122.450621,191498.08,Relbanks,703875593
+2015,2015-06-30,18,Sumitomo Mitsui,Japan,1526.98,JPY,122.450621,186979.65,Relbanks,703875593
+2015,2015-06-30,19,UBS,Europe,1525.76,USD,1.0,1525.76,Relbanks,703875593
+2015,2015-06-30,20,Royal Bank of Scotland,Europe,1517.66,GBP,0.635803,964.93,Relbanks,703875593
+2016,2016-12-31,1,ICBC,China,3473.24,CNY,6.944502,24119.92,S&P Global Market Intelligence,799898923
+2016,2016-12-31,2,China Construction Bank,China,3016.58,CNY,6.944502,20948.65,S&P Global Market Intelligence,799898923
+2016,2016-12-31,3,Agricultural Bank of China,China,2816.04,CNY,6.944502,19556.0,S&P Global Market Intelligence,799898923
+2016,2016-12-31,4,Bank of China,China,2604.3,CNY,6.944502,18085.57,S&P Global Market Intelligence,799898923
+2016,2016-12-31,5,MUFG,Japan,2589.56,JPY,117.066692,303151.22,S&P Global Market Intelligence,799898923
+2016,2016-12-31,6,JPMorgan Chase,United States,2490.97,USD,1.0,2490.97,S&P Global Market Intelligence,799898923
+2016,2016-12-31,7,HSBC,Europe,2374.03,USD,1.0,2374.03,S&P Global Market Intelligence,799898923
+2016,2016-12-31,8,BNP Paribas,Europe,2190.42,EUR,0.948677,2078.0,S&P Global Market Intelligence,799898923
+2016,2016-12-31,9,Bank of America,United States,2187.7,USD,1.0,2187.7,S&P Global Market Intelligence,799898923
+2016,2016-12-31,10,Wells Fargo,United States,1930.12,USD,1.0,1930.12,S&P Global Market Intelligence,799898923
+2016,2016-12-31,11,Crédit Agricole,Europe,1816.97,EUR,0.948677,1723.72,S&P Global Market Intelligence,799898923
+2016,2016-12-31,12,Japan Post Bank,Japan,1802.0,JPY,117.066692,210954.18,S&P Global Market Intelligence,799898923
+2016,2016-12-31,13,Citigroup,United States,1790.68,USD,1.0,1790.68,S&P Global Market Intelligence,799898923
+2016,2016-12-31,14,Mizuho,Japan,1752.19,JPY,117.066692,205123.09,S&P Global Market Intelligence,799898923
+2016,2016-12-31,15,Deutsche Bank,Europe,1675.69,EUR,0.948677,1589.69,S&P Global Market Intelligence,799898923
+2016,2016-12-31,16,Sumitomo Mitsui,Japan,1648.66,JPY,117.066692,193003.17,S&P Global Market Intelligence,799898923
+2016,2016-12-31,17,Barclays,Europe,1495.84,GBP,0.812238,1214.98,S&P Global Market Intelligence,799898923
+2016,2016-12-31,18,Société Générale,Europe,1453.91,EUR,0.948677,1379.29,S&P Global Market Intelligence,799898923
+2016,2016-12-31,19,Santander,Europe,1413.68,EUR,0.948677,1341.13,S&P Global Market Intelligence,799898923
+2016,2016-12-31,20,BPCE,Europe,1302.72,EUR,0.948677,1235.86,S&P Global Market Intelligence,799898923
+2017,2017-12-31,1,ICBC,China,4009.26,CNY,6.507463,26090.11,S&P Global Market Intelligence,842317337
+2017,2017-12-31,2,China Construction Bank,China,3400.25,CNY,6.507463,22127.0,S&P Global Market Intelligence,842317337
+2017,2017-12-31,3,Agricultural Bank of China,China,3235.65,CNY,6.507463,21055.87,S&P Global Market Intelligence,842317337
+2017,2017-12-31,4,Bank of China,China,2991.9,CNY,6.507463,19469.68,S&P Global Market Intelligence,842317337
+2017,2017-12-31,5,MUFG,Japan,2784.74,JPY,112.574002,313489.32,S&P Global Market Intelligence,842317337
+2017,2017-12-31,6,JPMorgan Chase,United States,2533.6,USD,1.0,2533.6,S&P Global Market Intelligence,842317337
+2017,2017-12-31,7,HSBC,Europe,2521.77,USD,1.0,2521.77,S&P Global Market Intelligence,842317337
+2017,2017-12-31,8,BNP Paribas,Europe,2357.07,EUR,0.83382,1965.37,S&P Global Market Intelligence,842317337
+2017,2017-12-31,9,Bank of America,United States,2281.23,USD,1.0,2281.23,S&P Global Market Intelligence,842317337
+2017,2017-12-31,10,Crédit Agricole,Europe,2117.16,EUR,0.83382,1765.33,S&P Global Market Intelligence,842317337
+2017,2017-12-31,11,Wells Fargo,United States,1951.76,USD,1.0,1951.76,S&P Global Market Intelligence,842317337
+2017,2017-12-31,12,Japan Post Bank,Japan,1874.02,JPY,112.574002,210965.93,S&P Global Market Intelligence,842317337
+2017,2017-12-31,13,Citigroup,United States,1842.47,USD,1.0,1842.47,S&P Global Market Intelligence,842317337
+2017,2017-12-31,14,Sumitomo Mitsui,Japan,1775.14,JPY,112.574002,199834.61,S&P Global Market Intelligence,842317337
+2017,2017-12-31,15,Deutsche Bank,Europe,1765.85,EUR,0.83382,1472.4,S&P Global Market Intelligence,842317337
+2017,2017-12-31,16,Santander,Europe,1736.23,EUR,0.83382,1447.7,S&P Global Market Intelligence,842317337
+2017,2017-12-31,17,Mizuho,Japan,1715.25,JPY,112.574002,193092.56,S&P Global Market Intelligence,842317337
+2017,2017-12-31,18,Barclays,Europe,1531.73,GBP,0.73979,1133.16,S&P Global Market Intelligence,842317337
+2017,2017-12-31,19,Société Générale,Europe,1531.13,EUR,0.83382,1276.69,S&P Global Market Intelligence,842317337
+2017,2017-12-31,20,BPCE,Europe,1512.27,EUR,0.83382,1260.96,S&P Global Market Intelligence,842317337
+2018,2018-12-31,1,ICBC,China,4027.44,CNY,6.877817,27699.99,S&P Global Market Intelligence,914657457
+2018,2018-12-31,2,China Construction Bank,China,3376.52,CNY,6.877817,23223.09,S&P Global Market Intelligence,914657457
+2018,2018-12-31,3,Agricultural Bank of China,China,3287.36,CNY,6.877817,22609.86,S&P Global Market Intelligence,914657457
+2018,2018-12-31,4,Bank of China,China,3092.21,CNY,6.877817,21267.65,S&P Global Market Intelligence,914657457
+2018,2018-12-31,5,MUFG,Japan,2812.88,JPY,109.912664,309171.13,S&P Global Market Intelligence,914657457
+2018,2018-12-31,6,JPMorgan Chase,United States,2622.53,USD,1.0,2622.53,S&P Global Market Intelligence,914657457
+2018,2018-12-31,7,HSBC,Europe,2558.12,USD,1.0,2558.12,S&P Global Market Intelligence,914657457
+2018,2018-12-31,8,Bank of America,United States,2354.51,USD,1.0,2354.51,S&P Global Market Intelligence,914657457
+2018,2018-12-31,9,BNP Paribas,Europe,2336.66,EUR,0.873362,2040.75,S&P Global Market Intelligence,914657457
+2018,2018-12-31,10,Crédit Agricole,Europe,2123.61,EUR,0.873362,1854.68,S&P Global Market Intelligence,914657457
+2018,2018-12-31,11,Citigroup,United States,1917.38,USD,1.0,1917.38,S&P Global Market Intelligence,914657457
+2018,2018-12-31,12,Japan Post Bank,Japan,1911.48,JPY,109.912664,210095.86,S&P Global Market Intelligence,914657457
+2018,2018-12-31,13,Wells Fargo,United States,1895.88,USD,1.0,1895.88,S&P Global Market Intelligence,914657457
+2018,2018-12-31,14,Sumitomo Mitsui,Japan,1848.2,JPY,109.912664,203140.59,S&P Global Market Intelligence,914657457
+2018,2018-12-31,15,Mizuho,Japan,1837.8,JPY,109.912664,201997.49,S&P Global Market Intelligence,914657457
+2018,2018-12-31,16,Santander,Europe,1670.79,EUR,0.873362,1459.21,S&P Global Market Intelligence,914657457
+2018,2018-12-31,17,Deutsche Bank,Europe,1543.55,EUR,0.873362,1348.08,S&P Global Market Intelligence,914657457
+2018,2018-12-31,18,Société Générale,Europe,1485.31,EUR,0.873362,1297.21,S&P Global Market Intelligence,914657457
+2018,2018-12-31,19,BPCE,Europe,1462.7,EUR,0.873362,1277.47,S&P Global Market Intelligence,914657457
+2018,2018-12-31,20,Barclays,Europe,1444.39,GBP,0.781249,1128.43,S&P Global Market Intelligence,914657457
+2019,2019-12-31,1,ICBC,China,4324.27,CNY,6.961456,30103.22,S&P Global Market Intelligence,964017953
+2019,2019-12-31,2,China Construction Bank,China,3653.11,CNY,6.961456,25430.97,S&P Global Market Intelligence,964017953
+2019,2019-12-31,3,Agricultural Bank of China,China,3572.98,CNY,6.961456,24873.14,S&P Global Market Intelligence,964017953
+2019,2019-12-31,4,Bank of China,China,3270.15,CNY,6.961456,22765.01,S&P Global Market Intelligence,964017953
+2019,2019-12-31,5,MUFG,Japan,2892.97,JPY,108.545487,314018.84,S&P Global Market Intelligence,964017953
+2019,2019-12-31,6,HSBC,Europe,2715.15,USD,1.0,2715.15,S&P Global Market Intelligence,964017953
+2019,2019-12-31,7,JPMorgan Chase,United States,2687.38,USD,1.0,2687.38,S&P Global Market Intelligence,964017953
+2019,2019-12-31,8,Bank of America,United States,2434.08,USD,1.0,2434.08,S&P Global Market Intelligence,964017953
+2019,2019-12-31,9,BNP Paribas,Europe,2429.26,EUR,0.890155,2162.42,S&P Global Market Intelligence,964017953
+2019,2019-12-31,10,Crédit Agricole,Europe,2256.72,EUR,0.890155,2008.83,S&P Global Market Intelligence,964017953
+2019,2019-12-31,11,Japan Post Bank,Japan,1984.62,JPY,108.545487,215421.54,S&P Global Market Intelligence,964017953
+2019,2019-12-31,12,Sumitomo Mitsui,Japan,1954.78,JPY,108.545487,212182.55,S&P Global Market Intelligence,964017953
+2019,2019-12-31,13,Citigroup,United States,1951.16,USD,1.0,1951.16,S&P Global Market Intelligence,964017953
+2019,2019-12-31,14,Wells Fargo,United States,1927.26,USD,1.0,1927.26,S&P Global Market Intelligence,964017953
+2019,2019-12-31,15,Mizuho,Japan,1874.89,JPY,108.545487,203510.85,S&P Global Market Intelligence,964017953
+2019,2019-12-31,16,Santander,Europe,1702.61,EUR,0.890155,1515.59,S&P Global Market Intelligence,964017953
+2019,2019-12-31,17,Société Générale,Europe,1522.05,EUR,0.890155,1354.86,S&P Global Market Intelligence,964017953
+2019,2019-12-31,18,Barclays,Europe,1510.14,GBP,0.757344,1143.7,S&P Global Market Intelligence,964017953
+2019,2019-12-31,19,BPCE,Europe,1501.59,EUR,0.890155,1336.65,S&P Global Market Intelligence,964017953
+2019,2019-12-31,20,Postal Savings Bank of China,China,1467.31,CNY,6.961456,10214.61,S&P Global Market Intelligence,964017953
+2021,2021-12-31,1,ICBC,China,5536.53,CNY,6.352375,35170.12,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,2,China Construction Bank,China,4762.46,CNY,6.352375,30252.93,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,3,Agricultural Bank of China,China,4575.95,CNY,6.352375,29068.15,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,4,Bank of China,China,4206.53,CNY,6.352375,26721.46,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,5,JPMorgan Chase,United States,3743.57,USD,1.0,3743.57,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,6,MUFG,Japan,3176.84,JPY,115.115663,365704.04,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,7,Bank of America,United States,3169.5,USD,1.0,3169.5,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,8,HSBC,Europe,2953.64,USD,1.0,2953.64,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,9,BNP Paribas,Europe,2905.83,EUR,0.882924,2565.63,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,10,Crédit Agricole,Europe,2674.35,EUR,0.882924,2361.25,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,11,Citigroup,United States,2291.41,USD,1.0,2291.41,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,12,Sumitomo Mitsui,Japan,2176.94,JPY,115.115663,250599.89,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,13,Japan Post Bank,Japan,1998.98,JPY,115.115663,230113.91,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,14,Postal Savings Bank of China,China,1981.53,CNY,6.352375,12587.42,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,15,Mizuho,Japan,1957.87,JPY,115.115663,225381.5,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,16,Wells Fargo,United States,1948.07,USD,1.0,1948.07,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,17,Barclays,Europe,1874.4,GBP,0.741904,1390.62,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,18,Bank of Communications,China,1836.38,CNY,6.352375,11665.37,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,19,Santander,Europe,1814.9,EUR,0.882924,1602.42,S&P Global Market Intelligence,1125385400
+2021,2021-12-31,20,BPCE,Europe,1724.12,EUR,0.882924,1522.27,S&P Global Market Intelligence,1125385400
+2022,2022-12-31,1,ICBC,China,5742.86,CNY,6.898744,39618.52,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,2,China Construction Bank,China,5016.81,CNY,6.898744,34609.69,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,3,Agricultural Bank of China,China,4919.03,CNY,6.898744,33935.13,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,4,Bank of China,China,4192.12,CNY,6.898744,28920.36,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,5,JPMorgan Chase,United States,3665.74,USD,1.0,3665.74,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,6,Bank of America,United States,3051.38,USD,1.0,3051.38,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,7,MUFG,Japan,2967.91,JPY,131.876992,391399.04,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,8,HSBC,Europe,2864.59,USD,1.0,2864.59,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,9,BNP Paribas,Europe,2849.61,EUR,0.937559,2671.68,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,10,Crédit Agricole,Europe,2542.61,EUR,0.937559,2383.85,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,11,Citigroup,United States,2416.68,USD,1.0,2416.68,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,12,Postal Savings Bank of China,China,2039.56,CNY,6.898744,14070.4,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,13,Sumitomo Mitsui,Japan,2006.75,JPY,131.876992,264644.15,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,14,Mizuho,Japan,1909.35,JPY,131.876992,251799.34,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,15,Bank of Communications,China,1883.72,CNY,6.898744,12995.3,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,16,Wells Fargo,United States,1881.02,USD,1.0,1881.02,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,17,Santander,Europe,1853.86,EUR,0.937559,1738.1,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,18,Barclays,Europe,1823.84,GBP,0.831549,1516.61,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,19,Japan Post Bank,Japan,1719.92,JPY,131.876992,226817.88,S&P Global Market Intelligence,1160499291
+2022,2022-12-31,20,UBS,Europe,1679.36,USD,1.0,1679.36,S&P Global Market Intelligence,1160499291
+2023,2023-12-31,1,ICBC,China,6303.44,CNY,7.104887,44785.23,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,2,Agricultural Bank of China,China,5623.12,CNY,7.104887,39951.63,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,3,China Construction Bank,China,5400.28,CNY,7.104887,38368.38,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,4,Bank of China,China,4578.28,CNY,7.104887,32528.16,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,5,JPMorgan Chase,United States,3875.39,USD,1.0,3875.39,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,6,Bank of America,United States,3180.15,USD,1.0,3180.15,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,7,HSBC,Europe,2919.84,USD,1.0,2919.84,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,8,BNP Paribas,Europe,2867.44,EUR,0.904977,2594.97,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,9,MUFG,Japan,2816.77,JPY,141.475113,398502.85,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,10,Crédit Agricole,Europe,2736.95,EUR,0.904977,2476.88,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,11,Postal Savings Bank of China,China,2217.86,CNY,7.104887,15757.64,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,12,Citigroup,United States,2200.83,USD,1.0,2200.83,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,13,Sumitomo Mitsui,Japan,2027.34,JPY,141.475113,286818.16,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,14,Santander,Europe,1986.36,EUR,0.904977,1797.61,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,15,Bank of Communications,China,1982.89,CNY,7.104887,14088.21,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,16,Wells Fargo,United States,1932.47,USD,1.0,1932.47,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,17,Mizuho,Japan,1923.56,JPY,141.475113,272135.87,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,18,Barclays,Europe,1891.72,GBP,0.786471,1487.78,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,19,Société Générale,Europe,1717.49,EUR,0.904977,1554.29,S&P Global Market Intelligence,1222925276
+2023,2023-12-31,20,UBS,Europe,1717.25,USD,1.0,1717.25,S&P Global Market Intelligence,1222925276
+2024,2024-12-31,1,ICBC,China,6688.74,CNY,7.299355,48823.49,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,2,Agricultural Bank of China,China,5923.76,CNY,7.299355,43239.63,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,3,China Construction Bank,China,5558.38,CNY,7.299355,40572.59,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,4,Bank of China,China,4803.51,CNY,7.299355,35062.53,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,5,JPMorgan Chase,United States,4002.81,USD,1.0,4002.81,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,6,Bank of America,United States,3261.52,USD,1.0,3261.52,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,7,HSBC,Europe,2989.81,USD,1.0,2989.81,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,8,BNP Paribas,Europe,2809.83,EUR,0.962557,2704.62,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,9,Crédit Agricole,Europe,2693.58,EUR,0.962557,2592.72,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,10,MUFG,Japan,2628.12,JPY,156.954471,412495.18,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,11,Postal Savings Bank of China,China,2340.69,CNY,7.299355,17085.53,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,12,Citigroup,United States,2151.95,USD,1.0,2151.95,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,13,Bank of Communications,China,2041.45,CNY,7.299355,14901.27,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,14,Sumitomo Mitsui,Japan,1977.18,JPY,156.954471,310327.24,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,15,Wells Fargo,United States,1929.85,USD,1.0,1929.85,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,16,Santander,Europe,1901.94,EUR,0.962557,1830.72,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,17,Barclays,Europe,1900.67,GBP,0.798133,1516.99,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,18,Mizuho,Japan,1805.52,JPY,156.954471,283384.44,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,19,Goldman Sachs,United States,1675.97,USD,1.0,1675.97,S&P Global Market Intelligence,1314729650
+2024,2024-12-31,20,China Merchants Bank,China,1664.87,CNY,7.299355,12152.48,S&P Global Market Intelligence,1314729650
+2025,2025-12-31,1,ICBC,China,7645.8,CNY,7.001021,53528.41,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,2,Agricultural Bank of China,China,6974.82,CNY,7.001021,48830.86,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,3,China Construction Bank,China,6524.05,CNY,7.001021,45675.01,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,4,Bank of China,China,5484.11,CNY,7.001021,38394.37,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,5,JPMorgan Chase,United States,4424.9,USD,1.0,4424.9,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,6,Bank of America,United States,3411.74,USD,1.0,3411.74,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,7,BNP Paribas,Europe,3279.3,EUR,0.851064,2790.89,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,8,HSBC,Europe,3212.35,USD,1.0,3212.35,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,9,Crédit Agricole,Europe,3148.91,EUR,0.851064,2679.92,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,10,Postal Savings Bank of China,China,2671.0,CNY,7.001021,18699.73,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,11,MUFG,Japan,2666.71,JPY,156.67234,417799.7,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,12,Citigroup,United States,2622.2,USD,1.0,2622.2,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,13,Santander,Europe,2251.97,EUR,0.851064,1916.57,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,14,Bank of Communications,China,2222.98,CNY,7.001021,15563.13,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,15,Wells Fargo,United States,2148.63,USD,1.0,2148.63,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,16,Barclays,Europe,2078.28,GBP,0.742638,1543.41,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,17,Sumitomo Mitsui,Japan,2020.13,JPY,156.67234,316498.5,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,18,Société Générale,Europe,1986.83,EUR,0.851064,1690.92,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,19,Mizuho,Japan,1897.91,JPY,156.67234,297350.0,S&P Global Market Intelligence,1356908491
+2025,2025-12-31,20,China Merchants Bank,China,1868.71,CNY,7.001021,13082.88,S&P Global Market Intelligence,1356908491

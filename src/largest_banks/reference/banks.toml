@@ -1,0 +1,41 @@
+# Every bank that reached the top twenty of a list.
+#
+# region: where the head office is. currency: in which the bank publishes its accounts today.
+# page_names: the articles to which its name on the page was linked over the years.
+
+[banks]
+# China
+icbc = { name = "ICBC", region = "China", currency = "CNY", page_names = ["Industrial and Commercial Bank of China"] }
+china_construction_bank = { name = "China Construction Bank", region = "China", currency = "CNY", page_names = ["China Construction Bank", "China Construction Bank Corporation"] }
+agricultural_bank_of_china = { name = "Agricultural Bank of China", region = "China", currency = "CNY", page_names = ["Agricultural Bank of China"] }
+bank_of_china = { name = "Bank of China", region = "China", currency = "CNY", page_names = ["Bank of China"] }
+bank_of_communications = { name = "Bank of Communications", region = "China", currency = "CNY", page_names = ["Bank of Communications"] }
+postal_savings_bank_of_china = { name = "Postal Savings Bank of China", region = "China", currency = "CNY", page_names = ["Postal Savings Bank of China"] }
+china_merchants_bank = { name = "China Merchants Bank", region = "China", currency = "CNY", page_names = ["China Merchants Bank"] }
+china_development_bank = { name = "China Development Bank", region = "China", currency = "CNY", page_names = ["China Development Bank"] }
+
+# Japan
+mufg = { name = "MUFG", region = "Japan", currency = "JPY", page_names = ["Mitsubishi UFJ Financial Group", "MUFG"] }
+sumitomo_mitsui = { name = "Sumitomo Mitsui", region = "Japan", currency = "JPY", page_names = ["Sumitomo Mitsui Financial Group", "SMBC Group"] }
+mizuho = { name = "Mizuho", region = "Japan", currency = "JPY", page_names = ["Mizuho Financial Group"] }
+japan_post_bank = { name = "Japan Post Bank", region = "Japan", currency = "JPY", page_names = ["Japan Post Bank"] }
+
+# United States
+jpmorgan_chase = { name = "JPMorgan Chase", region = "United States", currency = "USD", page_names = ["JPMorgan Chase", "JPMorgan Chase & Co."] }
+bank_of_america = { name = "Bank of America", region = "United States", currency = "USD", page_names = ["Bank of America"] }
+citigroup = { name = "Citigroup", region = "United States", currency = "USD", page_names = ["Citigroup"] }
+wells_fargo = { name = "Wells Fargo", region = "United States", currency = "USD", page_names = ["Wells Fargo", "Wells Fargo & Co."] }
+goldman_sachs = { name = "Goldman Sachs", region = "United States", currency = "USD", page_names = ["Goldman Sachs"] }
+
+# Europe. HSBC reports in dollars; UBS has done so since October 2018, before that in francs.
+hsbc = { name = "HSBC", region = "Europe", currency = "USD", page_names = ["HSBC", "HSBC Holdings"] }
+ubs = { name = "UBS", region = "Europe", currency = "USD", page_names = ["UBS"] }
+barclays = { name = "Barclays", region = "Europe", currency = "GBP", page_names = ["Barclays", "Barclays PLC"] }
+royal_bank_of_scotland = { name = "Royal Bank of Scotland", region = "Europe", currency = "GBP", page_names = ["The Royal Bank of Scotland Group", "Royal Bank of Scotland Group"] }
+bnp_paribas = { name = "BNP Paribas", region = "Europe", currency = "EUR", page_names = ["BNP Paribas"] }
+credit_agricole = { name = "Crédit Agricole", region = "Europe", currency = "EUR", page_names = ["Crédit Agricole"] }
+societe_generale = { name = "Société Générale", region = "Europe", currency = "EUR", page_names = ["Société Générale"] }
+bpce = { name = "BPCE", region = "Europe", currency = "EUR", page_names = ["Groupe BPCE", "Group BPCE"] }
+deutsche_bank = { name = "Deutsche Bank", region = "Europe", currency = "EUR", page_names = ["Deutsche Bank"] }
+santander = { name = "Santander", region = "Europe", currency = "EUR", page_names = ["Banco Santander", "Santander Group"] }
+ing = { name = "ING", region = "Europe", currency = "EUR", page_names = ["ING Group"] }

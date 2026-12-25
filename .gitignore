@@ -1,8 +1,20 @@
+# Downloaded sources and the database: `make run` recreates them
+/data/
+
+# Python
 __pycache__/
-.pytest_cache/
+*.py[cod]
 .venv/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.vscode/
+.idea/
 .DS_Store
-# written by the pipeline
-Banks.db
-ETL.log
-data/

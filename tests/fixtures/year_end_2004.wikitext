@@ -1,0 +1,22 @@
+'''List of largest banks''' is a page about invented banks. This is the page at the end of 2004.
+It still shows the list of 2003, but the year in the header and two of the figures are new.
+
+== By total assets ==
+{| class="wikitable sortable mw-collapsible"
+|-
+! data-sort-type="number" | Rank
+! Bank name
+! Total assets<br>(2004)<br />([[United States dollar|US$]] Billion)
+|-
+|1
+|{{Flagicon|Southland}} [[Birch Bank]]
+|2,700.00
+|-
+|2
+|{{Flagicon|Northland}} [[Alder Bank]]
+|2,600.00
+|-
+|3
+|{{Flagicon|Southland}} [[Dogwood Bank]]
+|1,550.00
+|}

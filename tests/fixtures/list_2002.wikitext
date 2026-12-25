@@ -1,0 +1,42 @@
+'''List of largest banks''' is a page about invented banks. Layout: arrows next to the ranks,
+a line break in a header, thousands separators, one more column, and a second table below.
+
+== By total assets ==
+The ranking of the Almanac. Please note that accounting rules differ.<ref>https://example.com/2002</ref>
+
+{|class="wikitable sortable"
+|-
+! data-sort-type="number" | Rank
+! | Bank name
+! | Total assets<br>(US$ billion)
+! | Rank in 2001<ref name="last-year">[https://example.com/2001 The Almanac 2001]</ref>
+|-
+| 1 {{steady}}
+| {{flagicon|Southland
+}} [[Birch Bank|Birch & Co. (BIRCH)]]
+| 2,500.00
+| 1
+|-
+| 2{{steady}}
+| {{flagicon|Northland}} [[Alder Holdings]]
+| 2,200.00
+| 2
+|-
+| 3 {{increase|+1}}
+| {{flagicon|Northland}} [[Cedar Bank]]
+| 1,100.50
+| 4
+|}
+
+The banks by country:
+
+{|class="wikitable"
+|-
+! Rank
+! Country
+! Banks
+|-
+| 1
+| [[Northland]]
+| 2
+|}

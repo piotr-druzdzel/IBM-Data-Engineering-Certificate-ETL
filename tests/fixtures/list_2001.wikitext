@@ -1,0 +1,46 @@
+'''List of largest banks''' is a page about invented banks. Layout: whole numbers, a note with
+a link to another bank next to a name, and another ranking in the section before.
+
+== By market capitalization ==
+
+{| class="prettytable sortable"
+|-
+! | Rank
+! | Bank
+! | Market cap (US$ billion)
+|-
+| 1
+| {{flagicon|Northland}} [[Cedar Bank]]
+| 99
+|}
+
+== By total assets ==
+
+The ranking of the Almanac<ref name="almanac" /> (data collected from financial statements):
+
+{| class="prettytable sortable"
+|-
+! | Rank
+! | Bank
+! | Total assets (US$ billion)
+|-
+| 1
+| {{flagicon|Southland}} [[Birch Bank]] {{refn|group=note|This total includes [[Elm Bank]], which was bought in 2001.<ref name="almanac" />}}
+
+| 3000
+|-
+| 2
+| {{flagicon|Northland}} [[Alder Bank]]
+| 2000
+|-
+| 3
+| {{flagicon|Northland}} [[Cedar Bank]]
+| 1000
+|-
+| 4
+| {{flagicon|Southland}} [[Dogwood Bank]]
+| 900
+|}
+
+== References ==
+<ref name="almanac">{{cite web |url=https://example.com/2001 |title=The Almanac 2001}}</ref>

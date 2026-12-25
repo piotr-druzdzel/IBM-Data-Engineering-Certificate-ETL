@@ -1,5 +1,0 @@
-beautifulsoup4
-matplotlib
-pandas
-requests
-pytest

@@ -1,0 +1,193 @@
+# The revisions of the article that the pipeline reads.
+#
+# A saved revision never changes, so its text is pinned by its number and its SHA-256.
+# `saved` is the day on which the revision was saved.
+
+article = "List of largest banks"
+section = "By total assets"
+depth = 20                # the older lists stop at rank 20
+
+# These two banks have to match their own filings in every list. Two quarterly totals fit
+# only one date, so the check also proves the balance-sheet date.
+control_banks = ["jpmorgan_chase", "bank_of_america"]
+control_tolerance = 0.001
+
+# One list for each year: the first revision that shows it completely and without typing
+# errors. The page never showed a complete list for the end of 2020.
+
+[[list]]
+year = 2012
+balance_sheet_date = 2012-12-31
+source = "Relbanks"
+revision = 564230855
+saved = 2013-07-14
+sha256 = "1f70e5470b383fee718e52611147ca6421ede2120fb718be7f1747feab5b200d"
+
+[[list]]
+year = 2013
+balance_sheet_date = 2013-09-30
+source = "Relbanks"
+revision = 606903247
+saved = 2014-05-03
+sha256 = "da3aa8e30f00a9d4c2f1ca933319a0f9960f4fbe2ce39a29419b83f54a47c38e"
+
+[[list]]
+year = 2014
+balance_sheet_date = 2014-12-31
+source = "Relbanks"
+revision = 657306216
+saved = 2015-04-20
+sha256 = "6fc3d0331f708da26cc84015668f1bba2bd1d5529a3b9fd8fd1f2eb24da114e4"
+
+[[list]]
+year = 2015
+balance_sheet_date = 2015-06-30
+source = "Relbanks"
+revision = 703875593
+saved = 2016-02-08
+sha256 = "a69bc66a81023b720be2cbf1f441a25eec5b650ee9a892ca196d8e01bcfaea08"
+
+[[list]]
+year = 2016
+balance_sheet_date = 2016-12-31
+source = "S&P Global Market Intelligence"
+revision = 799898923
+saved = 2017-09-10
+sha256 = "6fd3de023b7c29e3f1d20634c95d2bc777ef5285c6d02a48676f39c055adc149"
+
+[[list]]
+year = 2017
+balance_sheet_date = 2017-12-31
+source = "S&P Global Market Intelligence"
+revision = 842317337
+saved = 2018-05-21
+sha256 = "9bcc836577612ae0aceda3c2bc1ec2b2c992d44f6e7e2cd8507f2b7739a66743"
+
+[[list]]
+year = 2018
+balance_sheet_date = 2018-12-31
+source = "S&P Global Market Intelligence"
+revision = 914657457
+saved = 2019-09-08
+sha256 = "2e6d014eb43333bb9d92b032fadb26f73a072a8f0da7a5b89899052e832ed791"
+
+[[list]]
+year = 2019
+balance_sheet_date = 2019-12-31
+source = "S&P Global Market Intelligence"
+revision = 964017953
+saved = 2020-06-23
+sha256 = "28f15ee8b06d9a8684e87e6acfc8fe074b9c2fed3fd3bdcf36fe108a7a59cb79"
+
+[[list]]
+year = 2021
+balance_sheet_date = 2021-12-31
+source = "S&P Global Market Intelligence"
+revision = 1125385400
+saved = 2022-12-03
+sha256 = "9012a09664bb79ec21110b7083bb3b5b05d6e246b752d5455dfe04d6ea996412"
+
+[[list]]
+year = 2022
+balance_sheet_date = 2022-12-31
+source = "S&P Global Market Intelligence"
+revision = 1160499291
+saved = 2023-06-16
+sha256 = "c7662543159220afa8a924884c40a5fccc5168039427682250e71aef2523d74f"
+
+[[list]]
+year = 2023
+balance_sheet_date = 2023-12-31
+source = "S&P Global Market Intelligence"
+revision = 1222925276
+saved = 2024-05-08
+sha256 = "d939252c73bcb79fbdbfc1fc0b20de471f67c295832cc42775895b0bfddaa7fa"
+
+[[list]]
+year = 2024
+balance_sheet_date = 2024-12-31
+source = "S&P Global Market Intelligence"
+revision = 1314729650
+saved = 2025-10-02
+sha256 = "ba24d77d043b1651bedc0dce4db436608a5b1312375f19c3a3e4c91bb1281814"
+
+[[list]]
+year = 2025
+balance_sheet_date = 2025-12-31
+source = "S&P Global Market Intelligence"
+revision = 1356908491
+saved = 2026-05-30
+sha256 = "63e50c800e394ff101ac5b730ccf0edfe617e9ed41b7705c3bda1f432892a299"
+
+# The last revision of each year since S&P's list came into use, compared with the list that
+# the page showed at that time (`shows`).
+
+[[year_end_page]]
+year = 2017
+shows = 2016
+revision = 817734392
+saved = 2017-12-30
+sha256 = "8256f4754db3a44a84f1585fdf5dd93a9e95ca69768084693e2d2d263b3f625e"
+
+[[year_end_page]]
+year = 2018
+shows = 2017
+revision = 875235822
+saved = 2018-12-24
+sha256 = "18c7dc6bffce9f51808066831b2e2dc77310501d4c411ecc0eb10cdcdf689b80"
+
+[[year_end_page]]
+year = 2019
+shows = 2018
+revision = 932867522
+saved = 2019-12-28
+sha256 = "8909e5773b0a3ef82fe9b270fc030f142ead6bcbdd8383fd9269d127f6d51d46"
+
+[[year_end_page]]
+year = 2020
+shows = 2019
+revision = 996972480
+saved = 2020-12-29
+sha256 = "b4a36b31998d9265feea0aa60ab4685c1b9ac70ba37f79d6152c8c3479cd4fb7"
+
+[[year_end_page]]
+year = 2021
+shows = 2019
+revision = 1061217195
+saved = 2021-12-20
+sha256 = "a0c0d2715d2e8aa21d436e9cd42041b46fe4eb181ecb0a70d94415761dfd8372"
+
+[[year_end_page]]
+year = 2022
+shows = 2021
+revision = 1130302418
+saved = 2022-12-29
+sha256 = "d38a40a084ae84542ce34fb9c94cf0e917b35c89f40e596604da33e41b4db3db"
+
+[[year_end_page]]
+year = 2023
+shows = 2022
+revision = 1190724039
+saved = 2023-12-19
+sha256 = "4bdfe52f556980b9991798f9500344efcc448451a126e47ee6787f92b2aea9fd"
+
+[[year_end_page]]
+year = 2024
+shows = 2023
+revision = 1263084680
+saved = 2024-12-14
+sha256 = "3b6a32f25e8c8a020ad04507c1d47bfe239469864048f790b0169435e371de0f"
+
+[[year_end_page]]
+year = 2025
+shows = 2024
+revision = 1323055400
+saved = 2025-11-19
+sha256 = "9f882d5cdd80cbf66f1c29868432317aae7a579617153f4b85814c849883a242"
+
+[[year_end_page]]
+year = 2026
+shows = 2025
+revision = 1391705966
+saved = 2026-12-15
+sha256 = "ddce7680c63e760135279e077b041691b9666cadc19b73e5dac2d57044e68db1"

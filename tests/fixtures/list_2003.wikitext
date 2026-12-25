@@ -1,0 +1,35 @@
+'''List of largest banks''' is a page about invented banks. Layout: pictures and a comment
+before the table, a year and a link in a header, cells without spaces.
+
+== By total assets ==
+{{multiple image
+| total_width = 300
+| image1      = Head office.jpg
+| caption1    = [[Birch Bank]]
+}}
+[[File:Alder tower.jpg|thumb|The tower of [[Alder Bank]]]]
+The list is based on the 2004 report of the Almanac. If [[Cedar Bank]] used other rules, it
+would have {{USD|1.23}}{{nbsp}}trillion.<ref name="almanac" />
+<!-- Please use one source for all figures. -->
+
+{| class="wikitable sortable mw-collapsible"
+|-
+! data-sort-type="number" | Rank
+! Bank name
+! Total assets<br>(2003)<br />([[United States dollar|US$]] Billion)
+|-
+|1
+|{{Flagicon|Northland}} [[Alder Bank]]
+|2,600.00
+|-
+|2
+|{{Flagicon|Southland}} [[Birch Bank]]
+|2,400.00
+|-
+|3
+|{{Flagicon|Southland}} [[Dogwood Bank]]
+|1,500.00
+|}
+
+== By market capitalization ==
+Nothing yet.

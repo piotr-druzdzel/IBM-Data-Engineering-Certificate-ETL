@@ -1,0 +1,73 @@
+[project]
+name = "largest-banks"
+version = "1.0.0"
+description = "A small, tested ETL pipeline: how the world's largest banks changed places between 2012 and 2025, from pinned Wikipedia revisions and ECB exchange rates."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Piotr Drużdżel" }]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "matplotlib>=3.11.2",
+    "mwparserfromhell>=0.7.3",
+]
+
+[project.scripts]
+largest-banks = "largest_banks.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", # pycodestyle
+    "F",      # pyflakes: unused imports, undefined names
+    "I",      # import sorting
+    "B",      # bugbear: likely bugs
+    "UP",     # modern syntax for the target Python
+    "SIM",    # simplifications
+    "C4",     # comprehensions
+    "PTH",    # pathlib instead of os.path
+    "DTZ",    # naive datetimes
+    "S",      # security (bandit)
+    "BLE",    # blind `except:`
+    "T20",    # stray print()
+    "RUF",    # ruff-specific
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests are made of asserts.
+"tests/**" = ["S101"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+warn_unreachable = true
+mypy_path = "tests"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+filterwarnings = ["error"]
+
+[tool.coverage.run]
+source = ["largest_banks"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
